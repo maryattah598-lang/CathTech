@@ -55,7 +55,11 @@
       if (value === null) return;
       swap(node, name, value, function (v) { node.setAttribute(name, v); }, function (src) {
         if (name !== "href") return words(src);
-        return current === "NG" && src.indexOf("tel:") === 0 ? "tel:+2349077673449" : src;
+        if (current !== "NG") return src;
+        if (src.indexOf("tel:") === 0) return "tel:+2349077673449";
+        if (src.indexOf("wa.me/447446315817") < 0) return src;
+        var text = src.split("?")[1];
+        return "https://wa.me/2347033641773?" + (text || "s=t");
       });
     });
     for (var c = node.firstChild; c; c = c.nextSibling) walk(c);
