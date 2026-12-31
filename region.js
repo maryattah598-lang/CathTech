@@ -18,7 +18,7 @@
     if (current === "GB") return text;
     var i = KEYS.indexOf(text);
     if (i > -1 && COPY[current]) return COPY[current][i];
-    if (current === "NG") text = text.replace(/\+44\s?7446\s?315\s?817/g, "+234 907 767 3449");
+    if (current === "NG") text = text.replace(/\+44\s?7446\s?315\s?817/g, "+234 703 364 1773");
     return text
       .replace(/We do not convert currencies\./g, "Converted website prices are a guide, and your quote confirms the amount.")
       .replace(/Prices are in pounds sterling\./g, "Prices are shown in " + r.money + ".")
@@ -56,7 +56,7 @@
       swap(node, name, value, function (v) { node.setAttribute(name, v); }, function (src) {
         if (name !== "href") return words(src);
         if (current !== "NG") return src;
-        if (src.indexOf("tel:") === 0) return "tel:+2349077673449";
+        if (src.indexOf("tel:") === 0) return "tel:+2347033641773";
         if (src.indexOf("wa.me/447446315817") < 0) return src;
         var text = src.split("?")[1];
         return "https://wa.me/2347033641773?" + (text || "s=t");
