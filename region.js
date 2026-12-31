@@ -91,7 +91,6 @@
     try { localStorage.setItem("cath-region-choice", picker.value); } catch (e) {}
     show(picker.value);
   };
-  document.body.appendChild(picker);
 
   /* First guess from the phone's time zone, then corrected by the IP lookup */
   var zone = "";
@@ -99,7 +98,7 @@
   var guess = zone === "Europe/London" ? "GB" : zone === "Africa/Lagos" ? "NG" : zone.indexOf("Europe/") === 0 ? "EU" : "INT";
   var forced = (new URLSearchParams(location.search).get("region") || "").toUpperCase();
   var saved;
-  try { saved = localStorage.getItem("cath-region-choice"); } catch (e) {}
+  try { localStorage.removeItem("cath-region-choice"); } catch (e) {}
   chosen = !!(REGIONS[forced] || REGIONS[saved]);
   show(REGIONS[forced] ? forced : REGIONS[saved] ? saved : guess);
 
