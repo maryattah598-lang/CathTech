@@ -4,7 +4,7 @@
   var REGIONS = {
     GB:  { rate: 1,    sym: "£", step: 1,    lang: "en-GB", money: "pounds sterling", biz: "UK businesses",       market: "UK" },
     EU:  { rate: 1.20, sym: "€", step: 1,    lang: "en-IE", money: "euros", biz: "European businesses", market: "European" },
-    NG:  { rate: 1778.13, sym: "₦", step: 1000, lang: "en-NG", money: "naira", biz: "Nigerian businesses", market: "Nigerian" },
+    NG:  { rate: 1000, sym: "₦", step: 1000, lang: "en-NG", money: "naira", biz: "Nigerian businesses", market: "Nigerian" },
     INT: { rate: 1.28, sym: "$", step: 1,    lang: "en",    money: "US dollars", biz: "businesses worldwide", market: "international" }
   };
   /* Countries that use the euro, plus the other EU countries */
